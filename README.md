@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Build your past.</strong></p>
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/reruna/)
+
 RERUNA is a minimalist strategy arcade game where every move becomes part of a repeating past. You do not run away from your previous selves — you build a system out of them.
 
 The project is **Android-first**, while the game rules are intentionally kept platform-independent so the core can later move to other platforms without being redesigned.
